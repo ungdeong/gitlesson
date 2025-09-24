@@ -1,0 +1,20 @@
+*{
+    color: white;
+}
+
+#special h1{
+    color:yellow;
+}
+
+.green{
+    background:green;
+}
+
+.blue {
+    background:blue;
+}
+
+
+li {
+    color:violet;
+}
